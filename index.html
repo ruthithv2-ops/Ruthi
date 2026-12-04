@@ -1,172 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nema Al Ruthi | Personal Portfolio</title>
-  <style>
-    :root {
-      --bg-warm: #fbf4ee;
-      --card-bg: #fffaf5;
-      --maroon: #6e1b2a;
-      --maroon-dark: #490f1a;
-      --text-main: #2a1418;
-      --text-soft: #68494f;
-      --border-warm: #e8d3c9;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background-color: var(--bg-warm);
-      color: var(--text-main);
-      line-height: 1.6;
-      padding: 18px;
-    }
-
-    .wrap {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    header {
-      background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
-      color: #fffaf5;
-      padding: 32px 22px;
-      border-radius: 18px;
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    header h1 {
-      font-size: 1.9rem;
-      margin-bottom: 6px;
-    }
-
-    header p {
-      color: #f8dfd6;
-      font-size: 0.98rem;
-    }
-
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-warm);
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 18px;
-    }
-
-    .card h2 {
-      color: var(--maroon);
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-      border-bottom: 2px solid var(--border-warm);
-      padding-bottom: 6px;
-    }
-
-    ul, ol {
-      padding-left: 22px;
-      color: var(--text-soft);
-    }
-
-    li {
-      margin-bottom: 6px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-      font-size: 0.95rem;
-    }
-
-    th, td {
-      border: 1px solid var(--border-warm);
-      padding: 10px 12px;
-      text-align: left;
-    }
-
-    th {
-      background-color: var(--maroon);
-      color: #ffffff;
-    }
-
-    tr:nth-child(even) td {
-      background-color: #fdf6f1;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--text-soft);
-      font-size: 0.9rem;
-      padding: 10px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Nema Al Ruthi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fbf4f6;
+            color: #2e151d;
+            line-height: 1.6;
+        }
+        nav {
+            background-color: #6e172f;
+            padding: 14px 10px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(110, 23, 47, 0.2);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 25px 16px 50px;
+        }
+        .hero {
+            text-align: center;
+            padding: 20px 10px 30px;
+        }
+        .hero .badge {
+            color: #6e172f;
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .hero h1 {
+            color: #5a1025;
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+        .hero p {
+            color: #3d222a;
+            font-size: 16px;
+            max-width: 500px;
+            margin: 0 auto 22px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #6e172f;
+            color: #ffffff;
+            padding: 11px 26px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            box-shadow: 0 4px 12px rgba(110, 23, 47, 0.28);
+        }
+        .photo-box {
+            margin-top: 26px;
+            background: #ffffff;
+            padding: 10px;
+            border-radius: 18px;
+            display: inline-block;
+            box-shadow: 0 6px 18px rgba(110, 23, 47, 0.14);
+        }
+        .photo-box img {
+            width: 260px;
+            max-width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 28px 22px;
+            margin-top: 24px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(110, 23, 47, 0.08);
+            border: 1px solid #f2dce2;
+        }
+        .card h2 {
+            color: #5a1025;
+            font-size: 24px;
+            margin-bottom: 14px;
+        }
+        .card p {
+            color: #3d222a;
+            font-size: 15px;
+        }
+        .info-box {
+            background: #fdf3f6;
+            border: 1px solid #efd3dc;
+            border-radius: 14px;
+            padding: 16px;
+            margin-top: 16px;
+            font-size: 16px;
+            color: #2e151d;
+        }
+        .info-box p {
+            margin: 6px 0;
+        }
+        .item-list {
+            list-style: none;
+            margin-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+        }
+        .item-list li {
+            width: 100%;
+            max-width: 380px;
+            background: #fdf5f7;
+            border: 1px solid #efd3dc;
+            border-radius: 12px;
+            padding: 12px 18px;
+            font-weight: 600;
+            font-size: 16px;
+            color: #2e151d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+    </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-            <img src="IMG-20250708-WA0001.jpg" alt="Nema Al Ruthi" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #ffffff; margin-bottom: 10px;" />
 
-      <h1>Nema Al Ruthi</h1>
-      <p>Personal Portfolio • Learning, Creativity &amp; Projects</p>
-    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#interests">Interests</a></li>
+        </ul>
+    </nav>
 
-    <section class="card">
-      <h2>About Me</h2>
-      <p style="color: var(--text-soft);">
-        Welcome to my personal portfolio! Here you can find my core focus areas,
-        current goals, and a quick overview of my work in an organized layout.
-      </p>
-    </section>
+    <div class="container">
+        <section id="home" class="hero">
+            <div class="badge">Hello, Welcome to My Portfolio!</div>
+            <h1>I'm Nema Al Ruthi</h1>
+            <p>I am a student of Rajshahi Cantonment Public School and College. Welcome to my personal portfolio website.</p>
+            <a href="#about" class="btn">Explore More</a>
 
-    <section class="card">
-      <h2>Key Highlights &amp; Focus Areas (List)</h2>
-      <ul>
-        <li>Creative design, visual aesthetics, and thoughtful layouts</li>
-        <li>Writing, storytelling, and structured content creation</li>
-        <li>Continuous learning and building clean web pages</li>
-      </ul>
-    </section>
+            <div class="photo-box">
+                <img src="IMG-20250708-WA0001.jpg" alt="Nema Al Ruthi">
+            </div>
+        </section>
 
-    <section class="card">
-      <h2>Portfolio Overview (Table)</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Section</th>
-            <th>Details</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Profile</td>
-            <td>Personal introduction &amp; bio</td>
-            <td>Active</td>
-          </tr>
-          <tr>
-            <td>Skills &amp; Interests</td>
-            <td>Design, writing, and digital tools</td>
-            <td>Growing</td>
-          </tr>
-          <tr>
-            <td>Web Hosting</td>
-            <td>Published with GitHub Pages</td>
-            <td>Live</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <p>Hello! I am a student who loves creativity, learning new things, and expressing ideas through words and visuals.</p>
+            <div class="info-box">
+                <p><strong>Name:</strong> Nema Al Ruthi</p>
+                <p><strong>Roll:</strong> 113</p>
+            </div>
+        </section>
 
-    <footer>
-      © Nema Al Ruthi • Personal Portfolio
-    </footer>
-  </div>
+        <section id="education" class="card">
+            <h2>My Education</h2>
+            <p><strong>Rajshahi Cantonment Public School and College</strong></p>
+            <p>Student Roll: 113</p>
+        </section>
+
+        <section id="skills" class="card">
+            <h2>✨ My Skills</h2>
+            <ul class="item-list">
+                <li>🎨 Creativity</li>
+                <li>🧩 Problem Solving</li>
+                <li>⏰ Time Management</li>
+                <li>📚 Self Learning</li>
+            </ul>
+        </section>
+
+        <section id="interests" class="card">
+            <h2>❤️ My Interests</h2>
+            <ul class="item-list">
+                <li>✍️ Writing</li>
+                <li>📷 Photography</li>
+                <li>✈️ Travelling</li>
+            </ul>
+        </section>
+    </div>
+
 </body>
 </html>
