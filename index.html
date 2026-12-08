@@ -16,6 +16,8 @@
             background-color: #fbf4f6;
             color: #2e151d;
             line-height: 1.6;
+            position: relative;
+            overflow-x: hidden;
         }
         nav {
             background-color: #6e172f;
@@ -30,25 +32,45 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 16px;
+            gap: 14px;
+            align-items: center;
         }
         nav ul li a {
             color: #ffffff;
             text-decoration: none;
             font-weight: 600;
             font-size: 14px;
+            transition: opacity 0.25s ease, transform 0.25s ease;
+            display: inline-block;
         }
         nav ul li a:hover {
+            opacity: 0.85;
+            transform: translateY(-1px);
             text-decoration: underline;
+        }
+        .nav-bow {
+            color: #f7c6d4;
+            font-size: 12px;
+            user-select: none;
         }
         .container {
             max-width: 650px;
             margin: 0 auto;
             padding: 25px 16px 50px;
+            position: relative;
+        }
+        .bow-accent {
+            color: #6e172f;
+            font-size: 14px;
+            letter-spacing: 6px;
+            margin: 8px 0;
+            opacity: 0.85;
+            user-select: none;
         }
         .hero {
             text-align: center;
             padding: 20px 10px 30px;
+            position: relative;
         }
         .hero .badge {
             color: #6e172f;
@@ -78,6 +100,12 @@
             font-weight: 600;
             font-size: 15px;
             box-shadow: 0 4px 12px rgba(110, 23, 47, 0.28);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+        }
+        .btn:hover {
+            background-color: #520e21;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(110, 23, 47, 0.34);
         }
         .photo-box {
             margin-top: 26px;
@@ -86,6 +114,26 @@
             border-radius: 18px;
             display: inline-block;
             box-shadow: 0 6px 18px rgba(110, 23, 47, 0.14);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        .photo-box:hover {
+            transform: translateY(-4px) scale(1.01);
+            box-shadow: 0 12px 24px rgba(110, 23, 47, 0.2);
+        }
+        .photo-bow {
+            position: absolute;
+            top: -10px;
+            right: -8px;
+            font-size: 20px;
+            background: #ffffff;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 3px 10px rgba(110, 23, 47, 0.2);
         }
         .photo-box img {
             width: 260px;
@@ -103,6 +151,13 @@
             text-align: center;
             box-shadow: 0 6px 20px rgba(110, 23, 47, 0.08);
             border: 1px solid #f2dce2;
+            transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+            position: relative;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 26px rgba(110, 23, 47, 0.14);
+            border-color: #e4b8c5;
         }
         .card h2 {
             color: #5a1025;
@@ -121,6 +176,10 @@
             margin-top: 16px;
             font-size: 16px;
             color: #2e151d;
+            transition: background-color 0.25s ease;
+        }
+        .info-box:hover {
+            background: #fae8ee;
         }
         .info-box p {
             margin: 6px 0;
@@ -135,18 +194,62 @@
         }
         .item-list li {
             width: 100%;
-            max-width: 380px;
+            max-width: 420px;
             background: #fdf5f7;
             border: 1px solid #efd3dc;
-            border-radius: 12px;
-            padding: 12px 18px;
-            font-weight: 600;
-            font-size: 16px;
+            border-radius: 14px;
+            padding: 14px 18px;
             color: #2e151d;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: center;
-            gap: 10px;
+            gap: 6px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+        }
+        .item-list li:hover {
+            transform: translateY(-3px) scale(1.01);
+            background-color: #fae8ee;
+            box-shadow: 0 8px 18px rgba(110, 23, 47, 0.12);
+        }
+        .item-title {
+            font-weight: 700;
+            font-size: 16px;
+            color: #5a1025;
+        }
+        .item-tag {
+            background-color: #f4dce3;
+            color: #6e172f;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .quote-card {
+            background: linear-gradient(135deg, #6e172f, #4d0d1f);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 28px 22px;
+            margin-top: 24px;
+            text-align: center;
+            box-shadow: 0 8px 22px rgba(110, 23, 47, 0.22);
+            transition: transform 0.28s ease, box-shadow 0.28s ease;
+        }
+        .quote-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px rgba(110, 23, 47, 0.3);
+        }
+        .quote-card h2 {
+            color: #ffdce5;
+            font-size: 20px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .quote-card blockquote {
+            font-size: 17px;
+            font-style: italic;
+            font-weight: 500;
+            line-height: 1.7;
+            color: #ffffff;
         }
         .insta-box {
             margin-top: 14px;
@@ -158,9 +261,26 @@
             color: #6e172f;
             text-decoration: none;
             font-weight: 700;
+            transition: color 0.25s ease;
         }
         .insta-box a:hover {
+            color: #420919;
             text-decoration: underline;
+        }
+        .wa-number {
+            margin: 14px 0 18px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #5a1025;
+        }
+        .footer-bows {
+            text-align: center;
+            margin-top: 28px;
+            font-size: 15px;
+            color: #6e172f;
+            letter-spacing: 8px;
+            opacity: 0.85;
+            user-select: none;
         }
     </style>
 </head>
@@ -169,68 +289,112 @@
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
+            <span class="nav-bow">🎀</span>
             <li><a href="#about">About</a></li>
+            <span class="nav-bow">🎀</span>
             <li><a href="#education">Education</a></li>
+            <span class="nav-bow">🎀</span>
             <li><a href="#skills">Skills</a></li>
+            <span class="nav-bow">🎀</span>
             <li><a href="#interests">Interests</a></li>
+            <span class="nav-bow">🎀</span>
+            <li><a href="#vibe">Vibe</a></li>
+            <span class="nav-bow">🎀</span>
             <li><a href="#instagram">Instagram</a></li>
+            <span class="nav-bow">🎀</span>
+            <li><a href="#say-hi">Say Hi</a></li>
         </ul>
     </nav>
 
     <div class="container">
         <section id="home" class="hero">
+            <div class="bow-accent">🎀 🎀 🎀</div>
             <div class="badge">Hello, Welcome to My Portfolio!</div>
             <h1>I'm Nema Al Ruthi</h1>
             <p>I am a student of Rajshahi Cantonment Public School and College. Welcome to my personal portfolio website.</p>
             <a href="#about" class="btn">Explore More</a>
 
             <div class="photo-box">
+                <span class="photo-bow">🎀</span>
                 <img src="IMG-20250708-WA0001.jpg" alt="Nema Al Ruthi">
             </div>
         </section>
 
         <section id="about" class="card">
-            <h2>About Me</h2>
+            <h2>🎀 About Me 🎀</h2>
             <p>Hello! I am a student who loves creativity, learning new things, and expressing ideas through words and visuals.</p>
             <div class="info-box">
                 <p><strong>Name:</strong> Nema Al Ruthi</p>
                 <p><strong>Age:</strong> 17</p>
                 <p><strong>Birthday:</strong> 21 April</p>
-                <p><strong>College:</strong> Rajshahi Cantonment Public School and College</p>
                 <p><strong>Previous School:</strong> Sristy Central School and College</p>
+                <p><strong>College:</strong> Rajshahi Cantonment Public School and College</p>
             </div>
+            <div class="bow-accent">🎀 🎀</div>
         </section>
 
         <section id="education" class="card">
-            <h2>My Education</h2>
+            <h2>🎀 Education 🎀</h2>
             <p><strong>Rajshahi Cantonment Public School and College</strong></p>
             <p>Student Roll: 113</p>
         </section>
 
         <section id="skills" class="card">
-            <h2>✨ My Skills</h2>
+            <h2>🎀 Skills 🎀</h2>
             <ul class="item-list">
-                <li>🎨 Crafting</li>
-                <li>✍️ Story Writing</li>
-                <li>🖌️ Art</li>
+                <li>
+                    <span class="item-title">Crafting</span>
+                    <span class="item-tag">DIY & Handmade Art</span>
+                </li>
+                <li>
+                    <span class="item-title">Story Writing</span>
+                    <span class="item-tag">Short Fiction & Creative Thoughts</span>
+                </li>
+                <li>
+                    <span class="item-title">Art</span>
+                    <span class="item-tag">Sketches & Visual Aesthetics</span>
+                </li>
             </ul>
         </section>
 
         <section id="interests" class="card">
-            <h2>❤️ My Interests</h2>
+            <h2>🎀 Interests 🎀</h2>
             <ul class="item-list">
-                <li>✍️ Writing</li>
-                <li>📷 Photography</li>
-                <li>✈️ Travelling</li>
+                <li>
+                    <span class="item-title">Writing</span>
+                    <span class="item-tag">Expressing Ideas in Words</span>
+                </li>
+                <li>
+                    <span class="item-title">Photography</span>
+                    <span class="item-tag">Capturing Aesthetic Moments</span>
+                </li>
+                <li>
+                    <span class="item-title">Travelling</span>
+                    <span class="item-tag">Exploring New Places</span>
+                </li>
             </ul>
         </section>
 
+        <section id="vibe" class="quote-card">
+            <h2>🎀 Favourite Quote & Current Vibe 🎀</h2>
+            <blockquote>"Half coffee, half daydream, wholly unfinished."</blockquote>
+        </section>
+
         <section id="instagram" class="card">
-            <h2>Instagram</h2>
+            <h2>🎀 Instagram 🎀</h2>
             <div class="insta-box">
                 <p>Instagram ID: <a href="https://www.instagram.com/ruthiiiiiiiiii._?evlk=eWNtOGtya2xxcGJ6" target="_blank">@ruthiiiiiiiiii._</a></p>
             </div>
         </section>
+
+        <section id="say-hi" class="card">
+            <h2>🐱 Say Hi 🎀</h2>
+            <p>Want to connect or send a quick message? Feel free to reach out on WhatsApp!</p>
+            <p class="wa-number">WhatsApp: 01794775550</p>
+            <a href="https://wa.me/8801794775550?text=Hi!" target="_blank" class="btn">Say Hi on WhatsApp</a>
+        </section>
+
+        <div class="footer-bows">🎀 🎀 🎀 🎀 🎀</div>
     </div>
 
 </body>
